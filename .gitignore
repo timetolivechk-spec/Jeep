@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+out/
+video/jeep_zj_lidar_1080x1920_silent.mp4
+*.exr
